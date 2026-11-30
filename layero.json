@@ -1,0 +1,6 @@
+{
+  "runtime": "node_web",
+  "nodeVersion": "22",
+  "startCommand": "node server.js",
+  "port": 3000
+}
